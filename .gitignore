@@ -1,0 +1,33 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Backups & temp files
+*.bak
+*.bak.*
+*.tmp
+*.log
+
+# Never commit credentials, tokens, or machine-local configs
+.env
+.env.*
+*secret*
+*token*
+*credential*
+*.pem
+*.key
+auth.json
+settings.json
+settings.local.json
+mcp_config.json
+local/
+private/
+
+# 第三方安装的 skills 与锁文件默认不入库；
+# 如需同步自己编写的跨设备公共 skill，在下方追加 `!skills/<name>/` 放行即可
+.skill-lock.json
+skills/*
+!skills/.gitkeep
